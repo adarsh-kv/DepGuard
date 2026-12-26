@@ -1,0 +1,49 @@
+DEPGUARD - DATASET PREPARATION REPORT
+=======================================================
+Original records: 60945
+Prepared records: 60945
+Records removed: 0
+
+Outcome distribution:
+outcome_label
+0    56000
+1     4945
+
+Normalized dependency scopes:
+scope_base
+compile     29644
+test        24847
+provided     5854
+runtime       590
+import          6
+system          4
+
+Update levels:
+update_level_clean
+Minor        29329
+Patch        15854
+Major        15041
+Unchanged      394
+Uncertain      325
+Missing          2
+
+Java version categories:
+java_version_category
+Java 8     50652
+Java 11    10293
+
+Metadata indicators:
+Module metadata: 5110
+Optional dependencies: 389
+Automatic markers: 4043
+
+Missing values in original columns:
+latest_versions        2
+classifier         60715
+update_level           2
+
+Validation:
+Record count preserved: PASS
+Scope normalization: PASS
+Target label conversion: PASS
+No records removed: PASS
