@@ -1,0 +1,52 @@
+DEPGUARD - FEATURE ENGINEERING REPORT
+=======================================================
+Input records: 60,945
+Output records: 60,945
+Output columns: 17
+
+Candidate predictive features:
+group_id
+artifact_id
+current_version_raw
+target_version_raw
+scope_feature
+has_module_metadata
+is_optional
+is_auto
+java_version_feature
+has_classifier
+
+Metadata columns (not model features):
+current_dep_notransitive_id
+mvn_project_detail_notransitive_id
+repository_url
+dependency_name
+classifier
+update_level_clean
+
+Outcome distribution:
+outcome_label
+0    56000
+1     4945
+
+Missing values in candidate features:
+group_id                0
+artifact_id             0
+current_version_raw     0
+target_version_raw      2
+scope_feature           0
+has_module_metadata     0
+is_optional             0
+is_auto                 0
+java_version_feature    0
+has_classifier          0
+
+Update level:
+Preserved as metadata; excluded from candidate features pending provenance verification.
+
+Validation:
+Record count preserved: PASS
+Dependency coordinates extracted: PASS
+Target labels validated: PASS
+Update IDs unique: PASS
+Metadata separated from candidate features: PASS
