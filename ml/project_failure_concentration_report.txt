@@ -1,0 +1,55 @@
+DEPGUARD PROJECT FAILURE CONCENTRATION
+======================================================================
+TOP PROJECT-DETAIL IDs IN CONFLICTING FAILURES
+----------------------------------------------------------------------
+ mvn_project_detail_notransitive_id  failed_updates  affected_dependencies                                      repository
+                               7858              23                     23                 https://github.com/apache/drill
+                               7811              17                     17                 https://github.com/apache/drill
+                               7868              16                     16                 https://github.com/apache/drill
+                               7431              13                     13          https://github.com/hazelcast/hazelcast
+                               7496              12                     12          https://github.com/hazelcast/hazelcast
+                               5145               8                      8        https://github.com/glowroot/glowroot.git
+                               7504               8                      8          https://github.com/hazelcast/hazelcast
+                              12256               6                      6               https://github.com/eurodyn/Qlack2
+                               2259               6                      6                  https://github.com/seata/seata
+                              12276               6                      6               https://github.com/eurodyn/Qlack2
+                              16547               4                      4           https://github.com/ltearno/hexa.tools
+                              12946               4                      4          https://github.com/ddf-project/DDF.git
+                              16549               4                      4           https://github.com/ltearno/hexa.tools
+                              16548               4                      4           https://github.com/ltearno/hexa.tools
+                              16539               4                      4           https://github.com/ltearno/hexa.tools
+                              16546               4                      4           https://github.com/ltearno/hexa.tools
+                              16544               4                      4           https://github.com/ltearno/hexa.tools
+                              16541               4                      4           https://github.com/ltearno/hexa.tools
+                              11022               4                      4 https://github.com/soi-toolkit/soi-toolkit-mule
+                               5036               4                      4        https://github.com/glowroot/glowroot.git
+
+ALL UPDATE OUTCOMES FOR THESE PROJECT-DETAIL IDs
+----------------------------------------------------------------------
+ mvn_project_detail_notransitive_id  total_updates  successes  failures                                      repository  dependencies
+                               2259              6          0         6                  https://github.com/seata/seata             6
+                               5036             10          6         4        https://github.com/glowroot/glowroot.git            10
+                               5145             42         16        26        https://github.com/glowroot/glowroot.git            42
+                               7431             14          0        14          https://github.com/hazelcast/hazelcast            14
+                               7496             13          0        13          https://github.com/hazelcast/hazelcast            13
+                               7504              8          0         8          https://github.com/hazelcast/hazelcast             8
+                               7811             18          0        18                 https://github.com/apache/drill            18
+                               7858             46          9        37                 https://github.com/apache/drill            46
+                               7868             16          0        16                 https://github.com/apache/drill            16
+                              11022              7          0         7 https://github.com/soi-toolkit/soi-toolkit-mule             7
+                              12256             12          3         9               https://github.com/eurodyn/Qlack2            12
+                              12276             13          4         9               https://github.com/eurodyn/Qlack2            13
+                              12946             25         19         6          https://github.com/ddf-project/DDF.git            25
+                              16539              4          0         4           https://github.com/ltearno/hexa.tools             4
+                              16541              4          0         4           https://github.com/ltearno/hexa.tools             4
+                              16544              4          0         4           https://github.com/ltearno/hexa.tools             4
+                              16546              4          0         4           https://github.com/ltearno/hexa.tools             4
+                              16547              4          0         4           https://github.com/ltearno/hexa.tools             4
+                              16548              4          0         4           https://github.com/ltearno/hexa.tools             4
+                              16549              5          1         4           https://github.com/ltearno/hexa.tools             5
+
+FAILURE DISTRIBUTION
+----------------------------------------------------------------------
+Total records in selected projects: 259
+Total failures: 201
+Total successes: 58

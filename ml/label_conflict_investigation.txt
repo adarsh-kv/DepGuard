@@ -1,0 +1,36 @@
+DEPGUARD WITHIN-REPOSITORY CONFLICT INVESTIGATION
+=================================================================
+Conflicting combinations: 230
+Records in conflicting combinations: 2,286
+
+PROJECT-DETAIL ANALYSIS
+-----------------------------------------------------------------
+Combinations spanning multiple project-detail IDs: 230
+Combinations within one project-detail ID: 0
+Conflicting groups within a single project-detail ID: 0
+
+PROJECT-DETAIL COUNT DISTRIBUTION
+-----------------------------------------------------------------
+2 project-detail IDs: 90 groups
+3 project-detail IDs: 42 groups
+4 project-detail IDs: 15 groups
+5 project-detail IDs: 6 groups
+6 project-detail IDs: 8 groups
+7 project-detail IDs: 1 groups
+8 project-detail IDs: 7 groups
+9 project-detail IDs: 8 groups
+10 project-detail IDs: 1 groups
+11 project-detail IDs: 5 groups
+12 project-detail IDs: 6 groups
+14 project-detail IDs: 2 groups
+16 project-detail IDs: 3 groups
+17 project-detail IDs: 2 groups
+23 project-detail IDs: 1 groups
+29 project-detail IDs: 1 groups
+30 project-detail IDs: 6 groups
+35 project-detail IDs: 1 groups
+41 project-detail IDs: 16 groups
+47 project-detail IDs: 1 groups
+48 project-detail IDs: 1 groups
+61 project-detail IDs: 6 groups
+76 project-detail IDs: 1 groups

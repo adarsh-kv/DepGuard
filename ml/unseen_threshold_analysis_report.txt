@@ -1,0 +1,27 @@
+DEPGUARD - UNSEEN DEPENDENCY THRESHOLD ANALYSIS
+=================================================================
+
+           Model  Threshold  Precision   Recall       F1  False Positives  False Negatives  True Positives  True Negatives
+Without Identity       0.30   0.137812 0.855410 0.237380            26464              715            4230           29534
+Without Identity       0.40   0.161704 0.788473 0.268369            20213             1046            3899           35785
+Without Identity       0.50   0.186572 0.719312 0.296293            15508             1388            3557           40490
+Without Identity       0.60   0.222136 0.633974 0.328996            10978             1810            3135           45020
+Without Identity       0.70   0.274601 0.528210 0.361347             6900             2333            2612           49098
+Without Identity       0.75   0.302413 0.474014 0.369250             5407             2601            2344           50591
+Without Identity       0.80   0.342383 0.400404 0.369128             3803             2965            1980           52195
+Without Identity       0.85   0.409965 0.327806 0.364311             2333             3324            1621           53665
+Without Identity       0.90   0.482773 0.232356 0.313720             1231             3796            1149           54767
+ Full + Identity       0.30   0.159298 0.794944 0.265411            20746             1014            3931           35252
+ Full + Identity       0.40   0.187303 0.720728 0.297335            15464             1381            3564           40534
+ Full + Identity       0.50   0.228471 0.644894 0.337407            10769             1756            3189           45229
+ Full + Identity       0.60   0.274919 0.548837 0.366336             7158             2231            2714           48840
+ Full + Identity       0.70   0.349369 0.442063 0.390287             4071             2759            2186           51927
+ Full + Identity       0.75   0.406184 0.387867 0.396814             2804             3027            1918           53194
+ Full + Identity       0.80   0.463675 0.334277 0.388484             1912             3292            1653           54086
+ Full + Identity       0.85   0.514552 0.268150 0.352566             1251             3619            1326           54747
+ Full + Identity       0.90   0.583231 0.191304 0.288107              676             3999             946           55322
+
+BEST F1 THRESHOLDS
+           Model  Threshold  Precision   Recall       F1  False Positives  False Negatives  True Positives  True Negatives
+ Full + Identity       0.75   0.406184 0.387867 0.396814             2804             3027            1918           53194
+Without Identity       0.75   0.302413 0.474014 0.369250             5407             2601            2344           50591

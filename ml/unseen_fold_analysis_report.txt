@@ -1,0 +1,18 @@
+DEPGUARD - UNSEEN DEPENDENCY FOLD ANALYSIS
+=================================================================
+Threshold: 0.75
+
+FOLD-WISE RESULTS
+ Fold  Records  Failures  Precision   Recall       F1  False Positives  False Negatives
+    1    12198       995   0.457589 0.412060 0.433633              486              585
+    2    12184       987   0.423710 0.391084 0.406744              525              601
+    3    12188       988   0.427704 0.356275 0.388736              471              636
+    4    12186       987   0.337534 0.379939 0.357483              736              612
+    5    12187       988   0.402650 0.399798 0.401219              586              593
+
+OVERALL RESULTS
+Precision: 0.40618382041507833
+Recall: 0.3878665318503539
+F1: 0.39681390296886315
+False Positives: 2804
+False Negatives: 3027

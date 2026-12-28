@@ -1,0 +1,56 @@
+DEPGUARD - FIRST ML EXPERIMENT
+=======================================================
+Dataset records: 60943
+Repositories: 3204
+Evaluation folds: 5
+Evaluation: StratifiedGroupKFold by repository
+
+Dummy Classifier
+-------------------------------------------------------
+Accuracy: 0.9189
+Failure Precision: 0.0000
+Failure Recall: 0.0000
+Failure F1: 0.0000
+Average Precision: 0.0811
+
+Classification report:
+              precision    recall  f1-score   support
+
+     Success       0.92      1.00      0.96     55998
+     Failure       0.00      0.00      0.00      4945
+
+    accuracy                           0.92     60943
+   macro avg       0.46      0.50      0.48     60943
+weighted avg       0.84      0.92      0.88     60943
+
+Confusion matrix:
+[[55998     0]
+ [ 4945     0]]
+
+Logistic Regression
+-------------------------------------------------------
+Accuracy: 0.7888
+Failure Precision: 0.2332
+Failure Recall: 0.7001
+Failure F1: 0.3498
+Average Precision: 0.3778
+
+Classification report:
+              precision    recall  f1-score   support
+
+     Success       0.97      0.80      0.87     55998
+     Failure       0.23      0.70      0.35      4945
+
+    accuracy                           0.79     60943
+   macro avg       0.60      0.75      0.61     60943
+weighted avg       0.91      0.79      0.83     60943
+
+Confusion matrix:
+[[44612 11386]
+ [ 1483  3462]]
+
+MODEL COMPARISON
+=======================================================
+                     Accuracy  Failure Precision  Failure Recall  Failure F1  Average Precision
+Dummy Classifier     0.918859           0.000000        0.000000    0.000000           0.081141
+Logistic Regression  0.788835           0.233163        0.700101    0.349821           0.377759

@@ -1,0 +1,52 @@
+DEPGUARD - DEPENDENCY IDENTITY EXPERIMENT
+=================================================================
+Dataset records: 60943
+Repositories: 3204
+Unique group IDs: 1977
+Unique artifact IDs: 4481
+Evaluation folds: 5
+Evaluation: StratifiedGroupKFold by repository
+Classification threshold: 0.5
+
+MODEL COMPARISON
+-----------------------------------------------------------------
+                        Accuracy  Failure Precision  Failure Recall  Failure F1  Average Precision  True Negatives  False Positives  False Negatives  True Positives
+Full + Identity Model   0.826937           0.271980        0.675632    0.387834           0.431818         47055.0           8943.0           1604.0          3341.0
+Identity-Only Model     0.820406           0.262470        0.670374    0.377240           0.416494         46683.0           9315.0           1630.0          3315.0
+Without Identity Model  0.788835           0.233163        0.700101    0.349821           0.377759         44612.0          11386.0           1483.0          3462.0
+
+Full + Identity Model
+-----------------------------------------------------------------
+Accuracy: 0.8269
+Failure Precision: 0.2720
+Failure Recall: 0.6756
+Failure F1: 0.3878
+Average Precision: 0.4318
+True Negatives: 47055
+False Positives: 8943
+False Negatives: 1604
+True Positives: 3341
+
+Identity-Only Model
+-----------------------------------------------------------------
+Accuracy: 0.8204
+Failure Precision: 0.2625
+Failure Recall: 0.6704
+Failure F1: 0.3772
+Average Precision: 0.4165
+True Negatives: 46683
+False Positives: 9315
+False Negatives: 1630
+True Positives: 3315
+
+Without Identity Model
+-----------------------------------------------------------------
+Accuracy: 0.7888
+Failure Precision: 0.2332
+Failure Recall: 0.7001
+Failure F1: 0.3498
+Average Precision: 0.3778
+True Negatives: 44612
+False Positives: 11386
+False Negatives: 1483
+True Positives: 3462

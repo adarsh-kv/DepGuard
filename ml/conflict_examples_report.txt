@@ -1,0 +1,387 @@
+TOP 5 WITHIN-REPOSITORY LABEL CONFLICTS
+======================================================================
+
+CONFLICT 2
+----------------------------------------------------------------------
+Repository: https://github.com/eclipse/rdf4j
+Dependency: ch.qos.logback:logback-classic
+Version transition: 1.1.11 -> 1.2.11
+Records: 76
+Project-detail IDs: 76
+Success records: 75
+Failure records: 1
+
+PROJECT-DETAIL BREAKDOWN:
+ mvn_project_detail_notransitive_id  records  successes  failures java_versions  scopes
+                              12940        1          1         0        Java 8    test
+                              12944        1          1         0        Java 8    test
+                              12947        1          1         0        Java 8    test
+                              12950        1          1         0        Java 8    test
+                              12952        1          1         0        Java 8    test
+                              12956        1          1         0        Java 8    test
+                              12957        1          1         0        Java 8    test
+                              12958        1          1         0        Java 8    test
+                              12960        1          1         0        Java 8    test
+                              12963        1          1         0        Java 8    test
+                              12995        1          1         0        Java 8    test
+                              12998        1          1         0        Java 8    test
+                              13000        1          1         0        Java 8    test
+                              13002        1          1         0        Java 8    test
+                              13004        1          1         0        Java 8    test
+                              13006        1          1         0        Java 8    test
+                              13011        1          1         0        Java 8    test
+                              13014        1          1         0        Java 8    test
+                              13016        1          1         0        Java 8    test
+                              13021        1          1         0        Java 8    test
+                              13023        1          1         0        Java 8    test
+                              13026        1          1         0        Java 8    test
+                              13030        1          1         0        Java 8    test
+                              13035        1          1         0        Java 8    test
+                              13038        1          1         0        Java 8    test
+                              13042        1          1         0        Java 8    test
+                              13045        1          1         0        Java 8    test
+                              13048        1          1         0        Java 8    test
+                              13058        1          1         0        Java 8    test
+                              13061        1          1         0        Java 8    test
+                              13064        1          1         0        Java 8    test
+                              13066        1          1         0        Java 8    test
+                              13068        1          1         0        Java 8    test
+                              13071        1          1         0        Java 8    test
+                              13074        1          0         1        Java 8    test
+                              13078        1          1         0        Java 8    test
+                              13085        1          1         0        Java 8    test
+                              13087        1          1         0        Java 8    test
+                              13088        1          1         0        Java 8    test
+                              13091        1          1         0        Java 8    test
+                              13092        1          1         0        Java 8    test
+                              13095        1          1         0        Java 8    test
+                              13098        1          1         0        Java 8    test
+                              13100        1          1         0        Java 8    test
+                              13103        1          1         0        Java 8    test
+                              13106        1          1         0        Java 8    test
+                              13110        1          1         0        Java 8    test
+                              13112        1          1         0        Java 8    test
+                              13115        1          1         0        Java 8    test
+                              13118        1          1         0        Java 8    test
+                              13123        1          1         0        Java 8    test
+                              13124        1          1         0        Java 8    test
+                              13125        1          1         0        Java 8    test
+                              13127        1          1         0        Java 8    test
+                              13132        1          1         0        Java 8    test
+                              13134        1          1         0        Java 8    test
+                              13137        1          1         0        Java 8    test
+                              13139        1          1         0        Java 8    test
+                              13142        1          1         0        Java 8    test
+                              13145        1          1         0        Java 8    test
+                              13151        1          1         0        Java 8    test
+                              13155        1          1         0        Java 8    test
+                              13161        1          1         0        Java 8    test
+                              13168        1          1         0        Java 8    test
+                              13173        1          1         0        Java 8    test
+                              13175        1          1         0        Java 8    test
+                              13178        1          1         0        Java 8    test
+                              13181        1          1         0        Java 8    test
+                              13185        1          1         0        Java 8    test
+                              13227        1          1         0        Java 8 compile
+                              13230        1          1         0        Java 8 compile
+                              13233        1          1         0        Java 8    test
+                              13239        1          1         0        Java 8    test
+                              13243        1          1         0        Java 8 runtime
+                              13247        1          1         0        Java 8    test
+                              13251        1          1         0        Java 8    test
+
+CONFLICT 15
+----------------------------------------------------------------------
+Repository: https://github.com/seata/seata
+Dependency: org.assertj:assertj-core
+Version transition: 3.12.2 -> 3.22.0
+Records: 61
+Project-detail IDs: 61
+Success records: 60
+Failure records: 1
+
+PROJECT-DETAIL BREAKDOWN:
+ mvn_project_detail_notransitive_id  records  successes  failures java_versions scopes
+                               2192        1          1         0        Java 8   test
+                               2194        1          1         0        Java 8   test
+                               2196        1          1         0        Java 8   test
+                               2197        1          1         0        Java 8   test
+                               2198        1          1         0        Java 8   test
+                               2199        1          1         0        Java 8   test
+                               2200        1          1         0        Java 8   test
+                               2203        1          1         0        Java 8   test
+                               2204        1          1         0        Java 8   test
+                               2205        1          1         0        Java 8   test
+                               2206        1          1         0        Java 8   test
+                               2207        1          1         0        Java 8   test
+                               2208        1          1         0        Java 8   test
+                               2209        1          1         0        Java 8   test
+                               2210        1          1         0        Java 8   test
+                               2211        1          1         0        Java 8   test
+                               2214        1          1         0        Java 8   test
+                               2215        1          1         0        Java 8   test
+                               2216        1          1         0        Java 8   test
+                               2217        1          1         0        Java 8   test
+                               2218        1          1         0        Java 8   test
+                               2219        1          1         0        Java 8   test
+                               2220        1          1         0        Java 8   test
+                               2221        1          1         0        Java 8   test
+                               2222        1          1         0        Java 8   test
+                               2224        1          1         0        Java 8   test
+                               2225        1          1         0        Java 8   test
+                               2226        1          1         0        Java 8   test
+                               2228        1          1         0        Java 8   test
+                               2229        1          1         0        Java 8   test
+                               2230        1          1         0        Java 8   test
+                               2231        1          1         0        Java 8   test
+                               2234        1          1         0        Java 8   test
+                               2235        1          1         0        Java 8   test
+                               2236        1          1         0        Java 8   test
+                               2237        1          1         0        Java 8   test
+                               2238        1          1         0        Java 8   test
+                               2239        1          1         0        Java 8   test
+                               2241        1          1         0        Java 8   test
+                               2242        1          1         0        Java 8   test
+                               2243        1          1         0        Java 8   test
+                               2244        1          1         0        Java 8   test
+                               2245        1          1         0        Java 8   test
+                               2246        1          1         0        Java 8   test
+                               2248        1          1         0        Java 8   test
+                               2251        1          1         0        Java 8   test
+                               2252        1          1         0        Java 8   test
+                               2253        1          1         0        Java 8   test
+                               2256        1          1         0        Java 8   test
+                               2257        1          1         0        Java 8   test
+                               2258        1          1         0        Java 8   test
+                               2259        1          0         1        Java 8   test
+                               2260        1          1         0        Java 8   test
+                               2261        1          1         0        Java 8   test
+                               2262        1          1         0        Java 8   test
+                               2264        1          1         0        Java 8   test
+                               2265        1          1         0        Java 8   test
+                               2266        1          1         0        Java 8   test
+                               2267        1          1         0        Java 8   test
+                               2268        1          1         0        Java 8   test
+                               2269        1          1         0        Java 8   test
+
+CONFLICT 28
+----------------------------------------------------------------------
+Repository: https://github.com/seata/seata
+Dependency: org.junit.jupiter:junit-jupiter-engine
+Version transition: 5.4.2 -> 5.9.0-M1
+Records: 61
+Project-detail IDs: 61
+Success records: 60
+Failure records: 1
+
+PROJECT-DETAIL BREAKDOWN:
+ mvn_project_detail_notransitive_id  records  successes  failures java_versions scopes
+                               2192        1          1         0        Java 8   test
+                               2194        1          1         0        Java 8   test
+                               2196        1          1         0        Java 8   test
+                               2197        1          1         0        Java 8   test
+                               2198        1          1         0        Java 8   test
+                               2199        1          1         0        Java 8   test
+                               2200        1          1         0        Java 8   test
+                               2203        1          1         0        Java 8   test
+                               2204        1          1         0        Java 8   test
+                               2205        1          1         0        Java 8   test
+                               2206        1          1         0        Java 8   test
+                               2207        1          1         0        Java 8   test
+                               2208        1          1         0        Java 8   test
+                               2209        1          1         0        Java 8   test
+                               2210        1          1         0        Java 8   test
+                               2211        1          1         0        Java 8   test
+                               2214        1          1         0        Java 8   test
+                               2215        1          1         0        Java 8   test
+                               2216        1          1         0        Java 8   test
+                               2217        1          1         0        Java 8   test
+                               2218        1          1         0        Java 8   test
+                               2219        1          1         0        Java 8   test
+                               2220        1          1         0        Java 8   test
+                               2221        1          1         0        Java 8   test
+                               2222        1          1         0        Java 8   test
+                               2224        1          1         0        Java 8   test
+                               2225        1          1         0        Java 8   test
+                               2226        1          1         0        Java 8   test
+                               2228        1          1         0        Java 8   test
+                               2229        1          1         0        Java 8   test
+                               2230        1          1         0        Java 8   test
+                               2231        1          1         0        Java 8   test
+                               2234        1          1         0        Java 8   test
+                               2235        1          1         0        Java 8   test
+                               2236        1          1         0        Java 8   test
+                               2237        1          1         0        Java 8   test
+                               2238        1          1         0        Java 8   test
+                               2239        1          1         0        Java 8   test
+                               2241        1          1         0        Java 8   test
+                               2242        1          1         0        Java 8   test
+                               2243        1          1         0        Java 8   test
+                               2244        1          1         0        Java 8   test
+                               2245        1          1         0        Java 8   test
+                               2246        1          1         0        Java 8   test
+                               2248        1          1         0        Java 8   test
+                               2251        1          1         0        Java 8   test
+                               2252        1          1         0        Java 8   test
+                               2253        1          1         0        Java 8   test
+                               2256        1          1         0        Java 8   test
+                               2257        1          1         0        Java 8   test
+                               2258        1          1         0        Java 8   test
+                               2259        1          0         1        Java 8   test
+                               2260        1          1         0        Java 8   test
+                               2261        1          1         0        Java 8   test
+                               2262        1          1         0        Java 8   test
+                               2264        1          1         0        Java 8   test
+                               2265        1          1         0        Java 8   test
+                               2266        1          1         0        Java 8   test
+                               2267        1          1         0        Java 8   test
+                               2268        1          1         0        Java 8   test
+                               2269        1          1         0        Java 8   test
+
+CONFLICT 41
+----------------------------------------------------------------------
+Repository: https://github.com/seata/seata
+Dependency: org.junit.jupiter:junit-jupiter-params
+Version transition: 5.4.2 -> 5.9.0-M1
+Records: 61
+Project-detail IDs: 61
+Success records: 60
+Failure records: 1
+
+PROJECT-DETAIL BREAKDOWN:
+ mvn_project_detail_notransitive_id  records  successes  failures java_versions scopes
+                               2192        1          1         0        Java 8   test
+                               2194        1          1         0        Java 8   test
+                               2196        1          1         0        Java 8   test
+                               2197        1          1         0        Java 8   test
+                               2198        1          1         0        Java 8   test
+                               2199        1          1         0        Java 8   test
+                               2200        1          1         0        Java 8   test
+                               2203        1          1         0        Java 8   test
+                               2204        1          1         0        Java 8   test
+                               2205        1          1         0        Java 8   test
+                               2206        1          1         0        Java 8   test
+                               2207        1          1         0        Java 8   test
+                               2208        1          1         0        Java 8   test
+                               2209        1          1         0        Java 8   test
+                               2210        1          1         0        Java 8   test
+                               2211        1          1         0        Java 8   test
+                               2214        1          1         0        Java 8   test
+                               2215        1          1         0        Java 8   test
+                               2216        1          1         0        Java 8   test
+                               2217        1          1         0        Java 8   test
+                               2218        1          1         0        Java 8   test
+                               2219        1          1         0        Java 8   test
+                               2220        1          1         0        Java 8   test
+                               2221        1          1         0        Java 8   test
+                               2222        1          1         0        Java 8   test
+                               2224        1          1         0        Java 8   test
+                               2225        1          1         0        Java 8   test
+                               2226        1          1         0        Java 8   test
+                               2228        1          1         0        Java 8   test
+                               2229        1          1         0        Java 8   test
+                               2230        1          1         0        Java 8   test
+                               2231        1          1         0        Java 8   test
+                               2234        1          1         0        Java 8   test
+                               2235        1          1         0        Java 8   test
+                               2236        1          1         0        Java 8   test
+                               2237        1          1         0        Java 8   test
+                               2238        1          1         0        Java 8   test
+                               2239        1          1         0        Java 8   test
+                               2241        1          1         0        Java 8   test
+                               2242        1          1         0        Java 8   test
+                               2243        1          1         0        Java 8   test
+                               2244        1          1         0        Java 8   test
+                               2245        1          1         0        Java 8   test
+                               2246        1          1         0        Java 8   test
+                               2248        1          1         0        Java 8   test
+                               2251        1          1         0        Java 8   test
+                               2252        1          1         0        Java 8   test
+                               2253        1          1         0        Java 8   test
+                               2256        1          1         0        Java 8   test
+                               2257        1          1         0        Java 8   test
+                               2258        1          1         0        Java 8   test
+                               2259        1          0         1        Java 8   test
+                               2260        1          1         0        Java 8   test
+                               2261        1          1         0        Java 8   test
+                               2262        1          1         0        Java 8   test
+                               2264        1          1         0        Java 8   test
+                               2265        1          1         0        Java 8   test
+                               2266        1          1         0        Java 8   test
+                               2267        1          1         0        Java 8   test
+                               2268        1          1         0        Java 8   test
+                               2269        1          1         0        Java 8   test
+
+CONFLICT 54
+----------------------------------------------------------------------
+Repository: https://github.com/seata/seata
+Dependency: org.junit.platform:junit-platform-launcher
+Version transition: 1.4.2 -> 1.9.0-M1
+Records: 61
+Project-detail IDs: 61
+Success records: 60
+Failure records: 1
+
+PROJECT-DETAIL BREAKDOWN:
+ mvn_project_detail_notransitive_id  records  successes  failures java_versions scopes
+                               2192        1          1         0        Java 8   test
+                               2194        1          1         0        Java 8   test
+                               2196        1          1         0        Java 8   test
+                               2197        1          1         0        Java 8   test
+                               2198        1          1         0        Java 8   test
+                               2199        1          1         0        Java 8   test
+                               2200        1          1         0        Java 8   test
+                               2203        1          1         0        Java 8   test
+                               2204        1          1         0        Java 8   test
+                               2205        1          1         0        Java 8   test
+                               2206        1          1         0        Java 8   test
+                               2207        1          1         0        Java 8   test
+                               2208        1          1         0        Java 8   test
+                               2209        1          1         0        Java 8   test
+                               2210        1          1         0        Java 8   test
+                               2211        1          1         0        Java 8   test
+                               2214        1          1         0        Java 8   test
+                               2215        1          1         0        Java 8   test
+                               2216        1          1         0        Java 8   test
+                               2217        1          1         0        Java 8   test
+                               2218        1          1         0        Java 8   test
+                               2219        1          1         0        Java 8   test
+                               2220        1          1         0        Java 8   test
+                               2221        1          1         0        Java 8   test
+                               2222        1          1         0        Java 8   test
+                               2224        1          1         0        Java 8   test
+                               2225        1          1         0        Java 8   test
+                               2226        1          1         0        Java 8   test
+                               2228        1          1         0        Java 8   test
+                               2229        1          1         0        Java 8   test
+                               2230        1          1         0        Java 8   test
+                               2231        1          1         0        Java 8   test
+                               2234        1          1         0        Java 8   test
+                               2235        1          1         0        Java 8   test
+                               2236        1          1         0        Java 8   test
+                               2237        1          1         0        Java 8   test
+                               2238        1          1         0        Java 8   test
+                               2239        1          1         0        Java 8   test
+                               2241        1          1         0        Java 8   test
+                               2242        1          1         0        Java 8   test
+                               2243        1          1         0        Java 8   test
+                               2244        1          1         0        Java 8   test
+                               2245        1          1         0        Java 8   test
+                               2246        1          1         0        Java 8   test
+                               2248        1          1         0        Java 8   test
+                               2251        1          1         0        Java 8   test
+                               2252        1          1         0        Java 8   test
+                               2253        1          1         0        Java 8   test
+                               2256        1          1         0        Java 8   test
+                               2257        1          1         0        Java 8   test
+                               2258        1          1         0        Java 8   test
+                               2259        1          0         1        Java 8   test
+                               2260        1          1         0        Java 8   test
+                               2261        1          1         0        Java 8   test
+                               2262        1          1         0        Java 8   test
+                               2264        1          1         0        Java 8   test
+                               2265        1          1         0        Java 8   test
+                               2266        1          1         0        Java 8   test
+                               2267        1          1         0        Java 8   test
+                               2268        1          1         0        Java 8   test
+                               2269        1          1         0        Java 8   test

@@ -1,0 +1,11 @@
+DEPGUARD - UNSEEN DEPENDENCY EXPERIMENT
+============================================================
+Records: 60943
+Unique dependencies: 4663
+Folds: 5
+Split method: StratifiedGroupKFold by dependency identity
+Threshold: 0.5
+
+                  Accuracy  Failure Precision  Failure Recall  Failure F1  Average Precision  True Negatives  False Positives  False Negatives  True Positives
+Without Identity  0.722757           0.186572        0.719312    0.296293           0.315882         40490.0          15508.0           1388.0          3557.0
+Full + Identity   0.794480           0.228471        0.644894    0.337407           0.353090         45229.0          10769.0           1756.0          3189.0

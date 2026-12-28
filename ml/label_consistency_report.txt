@@ -1,0 +1,19 @@
+DEPGUARD LABEL CONSISTENCY ANALYSIS
+============================================================
+Total records: 60,943
+
+Outcome distribution:
+Success (0): 55,998
+Failure (1): 4,945
+
+1. CONSISTENCY WITHIN THE SAME REPOSITORY
+Total groups: 30,348
+Repeated groups: 6,057
+Groups with conflicting labels: 230
+Records in conflicting groups: 2,286
+
+2. CONSISTENCY ACROSS ALL REPOSITORIES
+Total groups: 13,459
+Repeated groups: 5,059
+Groups with conflicting labels: 1,000
+Records in conflicting groups: 23,913

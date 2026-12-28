@@ -1,0 +1,56 @@
+DEPGUARD - FEATURE ABLATION EXPERIMENT
+=================================================================
+Dataset records: 60943
+Repositories: 3204
+Evaluation folds: 5
+Evaluation: StratifiedGroupKFold by repository
+Classification threshold: 0.5
+
+FEATURE CONFIGURATIONS
+-----------------------------------------------------------------
+Full Model: Version text + categorical + Boolean features
+Version-Only Model: Current and target version text
+Metadata-Only Model: Scope, Java version and Boolean features
+
+MODEL COMPARISON
+-----------------------------------------------------------------
+                     Accuracy  Failure Precision  Failure Recall  Failure F1  Average Precision  True Negatives  False Positives  False Negatives  True Positives
+Full Model           0.788835           0.233163        0.700101    0.349821           0.377759         44612.0          11386.0           1483.0          3462.0
+Version-Only Model   0.787096           0.230826        0.696259    0.346710           0.366447         44525.0          11473.0           1502.0          3443.0
+Metadata-Only Model  0.533515           0.109095        0.662690    0.187348           0.099685         29237.0          26761.0           1668.0          3277.0
+
+Full Model
+-----------------------------------------------------------------
+Accuracy: 0.7888
+Failure Precision: 0.2332
+Failure Recall: 0.7001
+Failure F1: 0.3498
+Average Precision: 0.3778
+True Negatives: 44612
+False Positives: 11386
+False Negatives: 1483
+True Positives: 3462
+
+Version-Only Model
+-----------------------------------------------------------------
+Accuracy: 0.7871
+Failure Precision: 0.2308
+Failure Recall: 0.6963
+Failure F1: 0.3467
+Average Precision: 0.3664
+True Negatives: 44525
+False Positives: 11473
+False Negatives: 1502
+True Positives: 3443
+
+Metadata-Only Model
+-----------------------------------------------------------------
+Accuracy: 0.5335
+Failure Precision: 0.1091
+Failure Recall: 0.6627
+Failure F1: 0.1873
+Average Precision: 0.0997
+True Negatives: 29237
+False Positives: 26761
+False Negatives: 1668
+True Positives: 3277
