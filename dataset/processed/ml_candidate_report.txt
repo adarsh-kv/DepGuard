@@ -1,0 +1,54 @@
+DEPGUARD ML CANDIDATE DATASET - STAGE 3
+=============================================
+Original records: 60945
+Excluded missing target versions: 2
+Candidate records: 60943
+Candidate columns: 18
+
+Target distribution:
+outcome_label
+0    55998
+1     4945
+
+Model feature candidates:
+group_id
+artifact_id
+current_version_raw
+target_version_raw
+scope_feature
+has_module_metadata
+is_optional
+is_auto
+java_version_feature
+has_classifier
+is_target_newer
+is_target_older
+is_same_version
+version_comparison_missing
+
+Metadata columns:
+current_dep_notransitive_id
+mvn_project_detail_notransitive_id
+repository_url
+
+Missing values:
+group_id                              0
+artifact_id                           0
+current_version_raw                   0
+target_version_raw                    0
+scope_feature                         0
+has_module_metadata                   0
+is_optional                           0
+is_auto                               0
+java_version_feature                  0
+has_classifier                        0
+is_target_newer                       0
+is_target_older                       0
+is_same_version                       0
+version_comparison_missing            0
+current_dep_notransitive_id           0
+mvn_project_detail_notransitive_id    0
+repository_url                        0
+outcome_label                         0
+
+Output: C:\Users\adars\Downloads\DepGuard\dataset\processed\depguard_ml_candidate_stage3.csv

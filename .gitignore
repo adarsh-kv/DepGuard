@@ -19,3 +19,9 @@ dataset/processed/*.csv
 # Temporary files
 *.tmp
 *.log
+# Maven build output
+**/target/
+
+# Generated Maven version comparison files
+tools/maven-version-checker/python_version_input.tsv
+tools/maven-version-checker/python_version_output.tsv
