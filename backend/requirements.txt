@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn[standard]
+pandas
+scikit-learn
+numpy
+sqlalchemy
+pymysql
+python-multipart
+python-dotenv
+joblib
