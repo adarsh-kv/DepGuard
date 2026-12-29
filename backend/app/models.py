@@ -68,7 +68,7 @@ class Dependency(Base):
     )
     group_id: Mapped[str] = mapped_column(String(255), nullable=False)
     artifact_id: Mapped[str] = mapped_column(String(255), nullable=False)
-    version: Mapped[str] = mapped_column(String(255), nullable=False)
+    version: Mapped[str | None] = mapped_column(String(255), nullable=True,)
     scope: Mapped[str | None] = mapped_column(String(50))
     classifier: Mapped[str | None] = mapped_column(String(255))
     dependency_type: Mapped[str | None] = mapped_column(String(50))

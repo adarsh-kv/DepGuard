@@ -1,16 +1,20 @@
 
 import re
 from pathlib import Path
-
 from defusedxml import ElementTree
-
 
 MAVEN_NAMESPACE = "http://maven.apache.org/POM/4.0.0"
 
 
-def get_child_text(element, tag):
-    """Get text from a direct child XML element."""
-    child = element.find(f"{{{MAVEN_NAMESPACE}}}{tag}")
+def get_tag(namespace, tag):
+    """Return a namespaced or namespace-free XML tag."""
+    if namespace:
+        return f"{{{namespace}}}{tag}"
+    return tag
+
+
+def get_child_text(element, tag, namespace):
+    child = element.find(get_tag(namespace, tag))
 
     if child is None:
         return None
@@ -19,12 +23,11 @@ def get_child_text(element, tag):
     return value or None
 
 
-def extract_properties(root):
-    """Extract properties declared in the POM."""
+def extract_properties(root, namespace):
     properties = {}
 
     properties_element = root.find(
-        f"{{{MAVEN_NAMESPACE}}}properties"
+        get_tag(namespace, "properties")
     )
 
     if properties_element is None:
@@ -37,16 +40,14 @@ def extract_properties(root):
             if property_element.text
             else ""
         )
-
         properties[property_name] = property_value
 
     return properties
 
 
 def resolve_property(value, properties, max_depth=10):
-    """Resolve simple Maven property placeholders."""
     if not value:
-        return value
+        return value, False
 
     resolved = value
 
@@ -64,7 +65,7 @@ def resolve_property(value, properties, max_depth=10):
             if replacement is not None:
                 resolved = resolved.replace(
                     f"${{{property_name}}}",
-                    replacement
+                    replacement,
                 )
                 changed = True
 
@@ -77,10 +78,6 @@ def resolve_property(value, properties, max_depth=10):
 
 
 def extract_direct_dependencies(pom_path):
-    """
-    Extract dependencies declared directly inside
-    the Maven project's dependencies section.
-    """
     pom_path = Path(pom_path)
 
     if not pom_path.is_file():
@@ -89,6 +86,7 @@ def extract_direct_dependencies(pom_path):
     root = ElementTree.parse(str(pom_path)).getroot()
 
     namespace = ""
+
     if root.tag.startswith("{"):
         namespace = root.tag[1:].split("}", 1)[0]
 
@@ -100,10 +98,10 @@ def extract_direct_dependencies(pom_path):
     ):
         raise ValueError("Unsupported Maven POM XML.")
 
-    properties = extract_properties(root)
+    properties = extract_properties(root, namespace)
 
     dependencies_element = root.find(
-        f"{{{MAVEN_NAMESPACE}}}dependencies"
+        get_tag(namespace, "dependencies")
     )
 
     if dependencies_element is None:
@@ -112,11 +110,19 @@ def extract_direct_dependencies(pom_path):
     dependencies = []
 
     for dependency in dependencies_element.findall(
-        f"{{{MAVEN_NAMESPACE}}}dependency"
+        get_tag(namespace, "dependency")
     ):
-        group_id = get_child_text(dependency, "groupId")
-        artifact_id = get_child_text(dependency, "artifactId")
-        raw_version = get_child_text(dependency, "version")
+        group_id = get_child_text(
+            dependency, "groupId", namespace
+        )
+
+        artifact_id = get_child_text(
+            dependency, "artifactId", namespace
+        )
+
+        raw_version = get_child_text(
+            dependency, "version", namespace
+        )
 
         if not group_id or not artifact_id:
             continue
@@ -142,11 +148,19 @@ def extract_direct_dependencies(pom_path):
             "artifact_id": resolved_artifact,
             "version": resolved_version,
             "version_raw": raw_version,
-            "scope": get_child_text(dependency, "scope") or "compile",
-            "classifier": get_child_text(dependency, "classifier"),
-            "type": get_child_text(dependency, "type") or "jar",
+            "scope": get_child_text(
+                dependency, "scope", namespace
+            ) or "compile",
+            "classifier": get_child_text(
+                dependency, "classifier", namespace
+            ),
+            "type": get_child_text(
+                dependency, "type", namespace
+            ) or "jar",
             "optional": (
-                get_child_text(dependency, "optional") or "false"
+                get_child_text(
+                    dependency, "optional", namespace
+                ) or "false"
             ).lower() == "true",
             "property_resolution_incomplete": (
                 group_unresolved

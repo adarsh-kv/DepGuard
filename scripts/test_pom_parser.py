@@ -3,9 +3,10 @@ import sys
 import tempfile
 from pathlib import Path
 
-# Add backend to Python import path
+# Add backend directory to Python import path
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(PROJECT_ROOT / "backend"))
+BACKEND_DIR = PROJECT_ROOT / "backend"
+sys.path.insert(0, str(BACKEND_DIR))
 
 from app.services.pom_parser import extract_direct_dependencies
 
@@ -41,7 +42,6 @@ def run_test(test_name, pom_content, expected_count, validator=None):
             passed = validator(dependencies)
 
         status = "PASS" if passed else "FAIL"
-
         print(f"[{status}] {test_name}")
 
         if not passed:
@@ -82,6 +82,8 @@ def main():
     print("DEPGUARD MAVEN POM PARSER TESTS")
     print("=" * 55)
 
+    results = []
+
     # Test 1: Multiple direct dependencies
     multiple_dependencies = f"""
     <project xmlns="{MAVEN_NAMESPACE}">
@@ -102,20 +104,47 @@ def main():
     </project>
     """
 
-    result = run_test(
-        "Multiple direct dependencies",
-        multiple_dependencies,
-        2,
-        lambda deps: (
-            deps[0]["artifact_id"] == "commons-lang3"
-            and deps[1]["artifact_id"] == "junit"
-            and deps[1]["scope"] == "test"
-        ),
+    results.append(
+        run_test(
+            "Multiple direct dependencies",
+            multiple_dependencies,
+            2,
+            lambda deps: (
+                deps[0]["artifact_id"] == "commons-lang3"
+                and deps[1]["artifact_id"] == "junit"
+                and deps[1]["scope"] == "test"
+            ),
+        )
     )
 
-    results = [result]
+    # Test 2: Namespace-free POM
+    namespace_free_pom = """
+    <project>
+        <modelVersion>4.0.0</modelVersion>
+        <dependencies>
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-lang3</artifactId>
+                <version>3.17.0</version>
+            </dependency>
+        </dependencies>
+    </project>
+    """
 
-    # Test 2: Property-based version
+    results.append(
+        run_test(
+            "Namespace-free POM",
+            namespace_free_pom,
+            1,
+            lambda deps: (
+                deps[0]["group_id"] == "org.apache.commons"
+                and deps[0]["artifact_id"] == "commons-lang3"
+                and deps[0]["version"] == "3.17.0"
+            ),
+        )
+    )
+
+    # Test 3: Property-based version
     property_pom = f"""
     <project xmlns="{MAVEN_NAMESPACE}">
         <modelVersion>4.0.0</modelVersion>
@@ -144,7 +173,7 @@ def main():
         )
     )
 
-    # Test 3: Dependency without explicit version
+    # Test 4: Dependency without explicit version
     missing_version_pom = f"""
     <project xmlns="{MAVEN_NAMESPACE}">
         <modelVersion>4.0.0</modelVersion>
@@ -166,7 +195,7 @@ def main():
         )
     )
 
-    # Test 4: POM without dependencies
+    # Test 5: POM without dependencies
     empty_pom = f"""
     <project xmlns="{MAVEN_NAMESPACE}">
         <modelVersion>4.0.0</modelVersion>
@@ -184,10 +213,10 @@ def main():
         )
     )
 
-    # Test 5: Invalid XML
+    # Test 6: Invalid XML
     results.append(run_invalid_xml_test())
 
-    # Test 6: Unsupported XML root
+    # Test 7: Unsupported XML root
     unsupported_pom = f"""
     <dependencies xmlns="{MAVEN_NAMESPACE}">
         <dependency>
@@ -212,7 +241,7 @@ def main():
     finally:
         unsupported_path.unlink(missing_ok=True)
 
-    # Summary
+    # Test summary
     passed = sum(results)
     total = len(results)
 
