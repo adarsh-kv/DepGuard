@@ -1,5 +1,6 @@
 
 from pathlib import Path
+from sqlalchemy.orm import sessionmaker
 
 from dotenv import load_dotenv
 from sqlalchemy import create_engine, text
@@ -44,3 +45,20 @@ def test_database_connection():
     with engine.connect() as connection:
         connection.execute(text("SELECT 1"))
     return True
+
+# Create a reusable database session factory
+SessionLocal = sessionmaker(
+    autocommit=False,
+    autoflush=False,
+    bind=engine,
+)
+
+
+# Provide a database session to FastAPI endpoints
+def get_db():
+    db = SessionLocal()
+
+    try:
+        yield db
+    finally:
+        db.close()
