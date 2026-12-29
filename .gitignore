@@ -10,6 +10,9 @@ __pycache__/
 .env
 .env.*
 
+# Uploaded Maven project files
+backend/uploads/
+
 # Original research dataset
 depguard_candidate_dataset.tsv
 
