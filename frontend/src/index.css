@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, "Courier New", monospace;
+  --color-sidebar: #171b26;
+  --color-sidebar-hover: #232938;
+  --color-canvas: #f6f7f9;
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-slate-800 antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-indigo-600);
+    outline-offset: 2px;
+  }
+}
